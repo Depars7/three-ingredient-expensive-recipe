@@ -1,5 +1,8 @@
 import os
 
+# Smash, crisp, snow: three ordinary things, one patient pan,
+# and the edges do all the showing off.
+# The middle stays soft while the crust shatters.
 TEXT = (
     "Baby potatoes, butter, Parmesan: smash flat, fry in foaming butter "
     "undisturbed until lacy-crisp, snow with Parmesan "
@@ -8,6 +11,7 @@ TEXT = (
 
 
 def main():
+    assert 1 <= len(TEXT) <= 160, "recipe line must fit the gate"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     try:
